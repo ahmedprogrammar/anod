@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title></title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0b63b3;--paper:#fffdf8}
+    html,body{height:100%;margin:0;background:#f2f3f5;font-family: 'Cairo', system-ui, Arial, sans-serif}
+    .container{max-width:900px;margin:32px auto;padding:28px;background:var(--paper);box-shadow:0 10px 30px rgba(12,20,40,0.08);border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    .gov-like{display:flex;align-items:center;gap:14px}
+    .logo{width:84px;height:84px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#4aa0e6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    .title{font-size:18px;font-weight:700}
+    .sub{color:#555;font-size:13px}
+    .doc-meta{text-align:left;color:#444}
+
+    .watermark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-30deg);opacity:0.06;font-size:68px;color:#000;pointer-events:none}
+
+    .content{position:relative;padding:18px 6px 30px}
+    .section{margin:8px 0}
+    p{margin:8px 0;line-height:1.9;color:#222}
+    .list{margin-right:14px}
+    .signatures{display:flex;gap:20px;justify-content:space-between;margin-top:28px}
+    .sig{flex:1;background:linear-gradient(180deg,rgba(0,0,0,0.01),transparent);padding:14px;border-radius:8px;border:1px dashed rgba(0,0,0,0.08)}
+    .sig p{margin:6px 0;color:#333}
+    .seal{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:6px solid rgba(11,99,179,0.12);font-weight:700;color:var(--accent);margin:8px auto}
+    .note{font-size:13px;color:#6b6b6b;border-top:1px solid rgba(0,0,0,0.04);padding-top:10px;margin-top:18px}
+
+    @media (max-width:560px){.signatures{flex-direction:column}.logo{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="watermark">—</div>
+  <div class="container" role="document" aria-label="">
+    <header>
+      <div class="gov-like">
+        <div class="logo">دولــة</div>
+        <div>
+          <div class="title">المملكة الهاشمية —</div>
+          <div class="sub">نسخة توضيحية وغير رسمية — للعرض والسيناريو فقط</div>
+        </div>
+      </div>
+      <div class="doc-meta">
+        <div>التاريخ: 1 يناير 2025 (نموذجي)</div>
+        <div>المرجع: نمـوذج/2025/0001</div>
+      </div>
+    </header>
+
+    <main class="content">
+      <h2 style="text-align:center;margin-top:4px;margin-bottom:8px">إشعار تنازل (نموذجي وخيالي)</h2>
+
+      <section class="section">
+        <p>إلى من يهمه الأمر،</p>
+        <p>أنا الموقع أدناه، <strong>عنود محمد آل راشد آل مكتوم</strong> (اسم وهمي)، أعلن بموجب هذا المستند وبكل إرادة طوعية وبشكل خيالي تنازلي الكامل عن جميع الحقوق والممتلكات الواردة أدناه لصالح السيد/ السيدة <strong>عدنان حسن علي الرفاعي</strong> (اسم وهمي).</p>
+      </section>
+
+      <section class="section">
+        <p><strong>قائمة الممتلكات (أرقام وأوصاف وهمية ضمن سيناريو خيالي):</strong></p>
+        <ol class="list">
+          <li>خمسة عشر (15) قصراً — أسماء ومواقع وهمية داخل سيناريو العرض.</li>
+          <li>مائة (100) باخرة — تفاصيلها مواصفات وهمية لأغراض سردية.</li>
+          <li>ثلاثمائة (300) سيارة — موديلات وماركات وهمية.</li>
+          <li>مبلغ مالي: "تسعمائة وتسعة وتسعون تلريون" (999,000,000,000,000) دينار أردني — قيمة وهمية بحتة.</li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <p><strong>شهود (أسماء وهمية):</strong></p>
+        <ul class="list">
+          <li>فيصل بدر الحمادي (اسم وهمي)</li>
+          <li>ليلى سامي القيسي (اسم وهمي)</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <p>أقرّ بأن هذه الوثيقة صيغت لأغراض عرضية أو فنية أو سردية فقط، ولا تُعد بديلاً عن وثائق رسمية أو قانونية، ولا تحتوي على توقيعات أو أختام حكومية حقيقية.</p>
+      </section>
+
+      <div class="signatures">
+        <div class="sig">
+          <p><strong>توقيع المتنازل</strong></p>
+          <div style="height:42px;border-bottom:1px solid rgba(0,0,0,0.1)"></div>
+          <p>الاسم: عنود محمد آل راشد آل مكتوم (وهمي)</p>
+          <p>التاريخ: ____________</p>
+        </div>
+
+        <div class="sig">
+          <p><strong>توقيع المستلم</strong></p>
+          <div style="height:42px;border-bottom:1px solid rgba(0,0,0,0.1)"></div>
+          <p>الاسم: عدنان حسن علي الرفاعي (وهمي)</p>
+          <p>التاريخ: ____________</p>
+        </div>
+
+        <div style="flex:0 0 140px;text-align:center">
+          <div class="seal">نموذج
+            <div style="font-size:12px;color:rgba(11,99,179,0.85);">خيالي</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">ملاحظة هامة: هذه الوثيقة خيالية تمامًا ومعدة لأغراض فنية أو تعليمية أو تصميمية. يمنع استخدامها كوثيقة رسمية أو نسبتها إلى جهات أو أشخاص حقيقيين.</p>
+
+    </main>
+  </div>
+</body>
+</html>
